@@ -1,7 +1,7 @@
-@import url("https://fonts.cdnfonts.com/css/pp-neue-montreal");
+@import url('https://fonts.cdnfonts.com/css/pp-neue-montreal');
 
 :root {
-  --font-primary: "PP Neue Montreal", sans-serif;
+  --font-primary: 'PP Neue Montreal', sans-serif;
   --text-color: rgba(245, 245, 245, 0.9);
 }
 
@@ -136,7 +136,9 @@ body {
   text-align: center;
   color: var(--text-color);
   will-change: transform, filter, opacity;
-  transition: filter 0.5s ease, opacity 0.5s ease;
+  transition:
+    filter 0.5s ease,
+    opacity 0.5s ease;
 }
 
 .progress-indicator {
@@ -177,7 +179,9 @@ body {
 .right-column.blur {
   filter: blur(8px);
   opacity: 0.3;
-  transition: filter 0.8s ease, opacity 0.8s ease;
+  transition:
+    filter 0.8s ease,
+    opacity 0.8s ease;
 }
 
 .content {
@@ -201,7 +205,9 @@ body {
   gap: 0.25rem;
   text-align: left;
   will-change: filter, opacity;
-  transition: filter 0.5s ease, opacity 0.5s ease;
+  transition:
+    filter 0.5s ease,
+    opacity 0.5s ease;
 }
 
 .right-column {
@@ -211,7 +217,9 @@ body {
   gap: 0.25rem;
   text-align: right;
   will-change: filter, opacity;
-  transition: filter 0.5s ease, opacity 0.5s ease;
+  transition:
+    filter 0.5s ease,
+    opacity 0.5s ease;
 }
 
 .featured {
@@ -225,13 +233,17 @@ body {
   height: 10vh;
   overflow: hidden;
   will-change: filter, opacity;
-  transition: filter 0.5s ease, opacity 0.5s ease;
+  transition:
+    filter 0.5s ease,
+    opacity 0.5s ease;
 }
 
 .featured.blur {
   filter: blur(8px);
   opacity: 0.3;
-  transition: filter 0.8s ease, opacity 0.8s ease;
+  transition:
+    filter 0.8s ease,
+    opacity 0.8s ease;
 }
 
 .featured-content {
@@ -318,7 +330,7 @@ body {
 }
 
 .artist.active::before {
-  content: "";
+  content: '';
   position: absolute;
   left: 0;
   top: 50%;
@@ -337,7 +349,7 @@ body {
 }
 
 .category.active::after {
-  content: "";
+  content: '';
   position: absolute;
   right: 0;
   top: 50%;
