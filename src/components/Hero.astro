@@ -120,8 +120,6 @@ import { baseUrl } from '@/utils/functions';
 
   CustomEase.create('customEase', 'M0,0 C0.86,0 0.07,1 1,1');
   let lenis;
-
-  // Sound management
   class SoundManager {
     constructor() {
       this.sounds = {};
@@ -718,11 +716,7 @@ import { baseUrl } from '@/utils/functions';
     debugInfo.textContent = `Current Section: 0 (Initial)`;
   }
 
-  // Global access to sound manager for adding more sounds later
   window.addSound = function (name, url, volume = 0.3) {
     soundManager.addSound(name, url, volume);
   };
-
-  // Example usage for adding more sounds later:
-  // window.addSound('background', 'path/to/background-music.mp3', 0.1);
 </script>
